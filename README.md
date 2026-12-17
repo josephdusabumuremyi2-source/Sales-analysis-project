@@ -1,112 +1,93 @@
-# 📊 Sales Performance Analysis Using Microsoft Excel
+# Sales Performance Analysis Using Excel
 
-**An exploratory sales data analysis project focused on evaluating business performance, identifying trends, and generating insights to support data-driven decision-making.**
+## Project Description
 
----
+This project is about analyzing sales data using Microsoft Excel. I worked on this project to improve my practical data analysis skills and understand how sales information can help businesses evaluate their performance.
 
-## 📌 1. Project Overview
+The analysis focuses on sales, profit, orders, products, and other business indicators. I used Excel to organize the information, explore the data, and present results in a way that is easier to understand.
 
-This project involves analyzing sales data using Microsoft Excel to evaluate business performance and understand patterns in sales and profitability.
+## Project Objectives
 
-The analysis applies data cleaning, data organization, PivotTables, and data visualization techniques to transform raw sales data into meaningful information that can support business decisions.
+The main objectives of this project were to:
 
-## 🎯 2. Project Objectives
+- Analyze overall sales performance.
+- Examine sales revenue and profit.
+- Identify products and categories contributing to sales.
+- Understand changes in sales performance.
+- Identify areas that may need improvement.
+- Use the results to support business decisions.
 
-The main objectives of this project are to:
+## Tools and Techniques
 
-- Evaluate overall sales performance.
-- Analyze revenue and profitability.
-- Identify top-performing products and categories.
-- Examine sales trends and patterns.
-- Explore factors that may influence business performance.
-- Develop evidence-based recommendations for improving sales performance.
+The main tool used for this project was Microsoft Excel.
 
-## 🛠️ 3. Tools and Techniques
-
-| Tool / Technique | Application |
+| Tool or Technique | Purpose |
 |---|---|
 | Microsoft Excel | Data analysis and reporting |
-| Data Cleaning | Preparing data for analysis |
-| PivotTables | Summarizing and exploring sales data |
-| Charts and Visualization | Communicating patterns and trends |
-| Analytical Thinking | Interpreting results and identifying business insights |
+| Data Cleaning | Preparing the data for analysis |
+| PivotTables | Summarizing and comparing information |
+| Charts | Presenting sales results visually |
+| Data Interpretation | Understanding the results |
 
-## 📂 4. Project Files
+## Project Files
 
-The repository contains the following files:
+The repository contains the following Excel files:
 
-- **sales analysis.xlsx** – Main Excel workbook containing the sales analysis.
-- **added.xlsx** – Additional supporting Excel workbook.
+- `sales analysis.xlsx` – Main workbook used for the sales analysis.
+- `added.xlsx` – Additional workbook related to the project.
 
-## 🔍 5. Analytical Approach
+## Analysis Process
 
-The project follows a structured data analysis process:
+I followed these steps while working on the project:
 
-1. **Data Inspection:** Reviewing the available dataset to understand its structure and variables.
-2. **Data Preparation:** Checking data quality and preparing information for analysis.
-3. **Data Analysis:** Using Excel functions and PivotTables to examine sales performance.
-4. **Data Visualization:** Presenting important findings through charts and visual summaries.
-5. **Interpretation:** Translating analytical results into meaningful business insights.
-6. **Recommendations:** Developing practical suggestions based on the findings.
+1. Reviewed the dataset to understand the available information.
+2. Prepared the data for analysis.
+3. Used PivotTables to summarize sales information.
+4. Examined sales and profit performance.
+5. Created visual presentations of the results.
+6. Reviewed the results to identify useful business insights.
 
-## 📈 6. Key Performance Indicators (KPIs)
+## Key Performance Indicators
 
-The analysis focuses on relevant business performance indicators, including:
+The analysis considers the following indicators, where supported by the available data:
 
-- Total Sales Revenue
-- Total Profit
-- Number of Orders
-- Units Sold
-- Average Order Value
-- Profit Margin
+- Total sales
+- Total profit
+- Number of orders
+- Units sold
+- Average order value
+- Profit margin
 
-*KPIs are included where supported by the available dataset and workbook.*
+## Findings
 
-## 💡 7. Key Findings
+This section will contain the main results obtained from the analysis, including sales trends, product performance, and profitability.
 
-This section will document the actual findings identified during the analysis.
+Specific figures and observations will be added after reviewing and validating the results in the workbook.
 
-The final findings will highlight:
+## Recommendations
 
-- Sales performance across different periods.
-- Product and category performance.
-- Revenue and profitability patterns.
-- Areas requiring business attention.
+The recommendations will be based on the actual findings from the analysis. They will focus on improving sales performance, understanding product performance, and supporting better business decisions.
 
-*Specific results will be added after validating the analysis in the Excel workbook.*
+## Skills Applied
 
-## 🚀 8. Business Recommendations
-
-Recommendations will be developed from the analytical findings, with attention to:
-
-- Improving sales performance.
-- Identifying opportunities for product growth.
-- Strengthening profitability.
-- Supporting evidence-based business planning.
-
-## 🎓 9. Skills Demonstrated
-
-Through this project, I demonstrate practical application of:
+Through this project, I practised:
 
 - Microsoft Excel
-- Data Cleaning and Preparation
+- Data cleaning
 - PivotTables
-- Data Analysis
-- Data Visualization
-- Business Intelligence Fundamentals
-- Analytical and Critical Thinking
-- Data-Driven Decision-Making
+- Data analysis
+- Data visualization
+- Data interpretation
+- Analytical thinking
 
-## 👨‍💻 10. About the Author
+## About Me
 
-**Aspiring Data Analyst | Economics Student**
+I am an Economics student at the University of Rwanda with an interest in data analysis, economic research, and business intelligence.
 
-I am an Economics student at the University of Rwanda with a strong interest in data analytics, econometrics, business intelligence, and evidence-based decision-making.
+I am developing my practical skills in Excel, SQL, Power BI, Python, and statistical analysis. I enjoy working with data and learning how to use it to understand problems and support decision-making.
 
-I am continuously developing practical skills in Excel, SQL, Power BI, Python, and statistical analysis to solve real-world analytical problems.
-
-**Professional Interests:** Data Analytics | Economic Research | Business Intelligence | Data Management
+**Areas of Interest:** Data Analytics, Economic Research, Business Intelligence, and Data Management.
 
 ---
 
-⭐ *Thank you for visiting this project. I welcome feedback and suggestions for improvement.*
+Thank you for visiting my project. Feedback and suggestions are welcome.
